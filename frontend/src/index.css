@@ -1,0 +1,50 @@
+:root {
+  --ink: #12161c;
+  --surface: #1b212b;
+  --surface-raised: #212832;
+  --border: #2c3440;
+  --parchment: #e9e5d8;
+  --parchment-dim: #9aa0ab;
+  --sage: #8fbf9f;
+  --sage-dim: #4d6b58;
+  --gold: #d9a441;
+  --gold-dim: #7a5f2c;
+  --brick: #c1554a;
+  --brick-dim: #6e3530;
+
+  --font-display: "Fraunces", serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--ink);
+  color: var(--parchment);
+  font-family: var(--font-body);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+}
+
+::selection {
+  background: var(--gold-dim);
+  color: var(--parchment);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

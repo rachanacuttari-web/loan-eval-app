@@ -1,0 +1,11 @@
+name,monthlyIncome,monthlyDebt,creditScore,loanAmount,employmentStatus,hasDefaultOrBankruptcy
+Asha Rao,95000,18000,760,600000,employed,false
+Vikram Shah,42000,19000,590,350000,employed,false
+Meera Nair,60000,22000,645,250000,self_employed,false
+Karan Mehta,150000,10000,810,300000,employed,false
+Priya Iyer,30000,5000,700,80000,unemployed,false
+Sanjay Gupta,70000,25000,680,500000,employed,false
+Divya Menon,55000,8000,720,150000,self_employed,false
+Farhan Khan,200000,15000,790,400000,employed,true
+Lakshmi Pillai,38000,17000,615,180000,employed,false
+Rohit Kapoor,85000,20000,655,450000,employed,false
